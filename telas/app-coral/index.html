@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apostolic HUB - Coral</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {"background":"#f6f7f9","surface":"#ffffff","surface-bright":"#ffffff","surface-dim":"#e6e8ec","surface-container-lowest":"#ffffff","surface-container-low":"#f6f7f9","surface-container":"#eef0f4","surface-container-high":"#e6e8ec","surface-container-highest":"#d7dae0","surface-variant":"#eef0f4","on-surface":"#1a1c21","on-background":"#1a1c21","on-surface-variant":"#5c616b","outline":"#d7dae0","outline-variant":"#e6e8ec","inverse-surface":"#1a1c21","secondary":"#5c616b","on-error-container":"#b3123a","error":"#b3123a","error-container":"#fce6ec","primary":"#052fae","primary-container":"#052fae","on-primary":"#ffffff","on-primary-container":"#ffffff","secondary-container":"#eef0f4","on-secondary-container":"#1a1c21","on-secondary":"#ffffff","tertiary":"#ffd700","on-error":"#ffffff","surface-tint":"#052fae","inverse-on-surface":"#f6f7f9",
+            brand: '#052fae',
+            'brand-container': '#eef2fd',
+            'page-bg': '#f6f7f9',
+            'border-subtle': '#e6e8ec',
+            'border-outline': '#d7dae0',
+            'text-[#1a1c21]': '#1a1c21',
+            'text-muted': '#5c616b',
+            'status-green': '#17694f',
+            'status-green-bg': '#e3f3ec',
+            'status-amber': '#9a4a00',
+            'status-amber-bg': '#fff0de',
+            'status-red': '#b3123a',
+            'status-red-bg': '#fce6ec',
+            'neutral-pill-bg': '#eceef2',
+            'neutral-pill-text': '#4a4f59',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #e5e7eb;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      color: #1a1c21;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mobile-frame {
+      width: 100%;
+      max-width: 390px;
+      min-height: 100vh;
+      background-color: #f6f7f9;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    }
+    .hero-shadow {
+      box-shadow: 0 4px 16px -2px rgba(5, 47, 174, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
+    }
+    .bottom-bar-shadow {
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.04);
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+<style id="sem-barra-rolagem">html{scrollbar-width:none}html::-webkit-scrollbar{display:none}</style></head>
+<body>
+  <div data-variante="padrao"><div class="mobile-frame">
+    
+    <header class="bg-white border-b border-[#e6e8ec] px-5 pt-3 pb-3.5 sticky top-0 z-20">
+      <div class="flex items-center gap-3">
+        <button aria-label="Voltar" class="w-12 h-12 -ml-2 rounded-full flex items-center justify-center text-[#1a1c21] active:bg-gray-100 transition-colors">
+          <i class="ph ph-arrow-left text-[24px]"></i>
+        </button>
+        <div class="flex flex-col">
+          <h1 class="text-[22px] font-bold leading-tight text-[#1a1c21] tracking-tight">Coral</h1>
+          <span class="text-[13px] font-medium text-text-muted leading-none mt-0.5">Pedra Alta - MG</span>
+        </div>
+      </div>
+    </header>
+
+    
+    <main class="flex-1 px-5 pt-5 pb-24 flex flex-col gap-6">
+
+      
+      <section class="bg-white rounded-[24px] p-5 border border-[#e6e8ec] hero-shadow flex flex-col">
+        <div class="flex items-center justify-between">
+          <span class="text-[13px] font-bold text-text-muted uppercase tracking-wider">Ensaio de hoje</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-status-green-bg text-status-green text-[13px] font-semibold">
+            <span class="w-1.5 h-1.5 rounded-full bg-status-green animate-pulse"></span>
+            Hoje
+          </span>
+        </div>
+
+        <div class="mt-2">
+          <div class="text-[28px] font-bold text-[#1a1c21] tracking-tight tabular-nums">19:00 às 21:00</div>
+          <div class="text-[16px] text-text-muted mt-0.5">Salão principal</div>
+        </div>
+
+        
+        <div class="mt-4 bg-[#eef2fd] rounded-xl px-3.5 py-2.5 flex items-center gap-2.5 text-brand">
+          <i class="ph ph-clock text-[20px] flex-shrink-0"></i>
+          <span class="text-[14px] font-semibold leading-tight">
+            Chamada aberta · <span class="font-medium text-brand/90">aceita presença até 19:35</span>
+          </span>
+        </div>
+
+        
+        <button class="mt-5 w-full h-[64px] bg-brand hover:bg-[#04258c] active:bg-[#031d6e] text-white rounded-full flex items-center justify-center gap-2.5 text-[18px] font-bold transition-colors shadow-sm">
+          <i class="ph ph-map-pin text-[24px]"></i>
+          <span>Estou aqui</span>
+        </button>
+
+        
+        <p class="text-[14px] text-text-muted text-center leading-snug mt-3 px-2">
+          Usamos sua localização só agora, para conferir que você está no local.
+        </p>
+
+        
+        <div class="mt-4 pt-3 border-t border-[#e6e8ec] flex justify-center">
+          <button class="min-h-[48px] px-6 text-[15px] font-semibold text-text-muted hover:text-status-red active:bg-gray-50 rounded-full transition-colors flex items-center justify-center">
+            Não vou
+          </button>
+        </div>
+      </section>
+
+      
+      <section class="flex flex-col gap-2.5">
+        <h2 class="text-[13px] font-bold text-text-muted uppercase tracking-wider px-1">Próximos ensaios</h2>
+        <div class="bg-white rounded-[24px] border border-[#e6e8ec] divide-y divide-[#e6e8ec] overflow-hidden">
+          
+          <div class="p-4 flex items-center gap-3.5 cursor-pointer">
+            <div class="w-[56px] h-[56px] rounded-2xl bg-[#eef0f4] flex flex-col items-center justify-center flex-shrink-0 text-center leading-none">
+              <span class="text-[18px] font-bold text-[#1a1c21] tabular-nums">05</span>
+              <span class="text-[11px] font-bold text-text-muted uppercase mt-0.5">DEZ</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="text-[16px] font-semibold text-[#1a1c21]">Sáb · 19:00 às 21:00</div>
+              <div class="text-[14px] text-text-muted mt-0.5">Ensaio ordinário</div>
+            </div>
+          </div>
+
+          
+          <div class="p-4 flex items-center gap-3.5 cursor-pointer">
+            <div class="w-[56px] h-[56px] rounded-2xl bg-[#eef0f4] flex flex-col items-center justify-center flex-shrink-0 text-center leading-none">
+              <span class="text-[18px] font-bold text-[#1a1c21] tabular-nums">12</span>
+              <span class="text-[11px] font-bold text-text-muted uppercase mt-0.5">DEZ</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="text-[16px] font-semibold text-[#1a1c21]">Sáb · 15:00 às 17:00</div>
+              <div class="mt-1.5 flex flex-wrap">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-[#eceef2] text-[#4a4f59] text-[12px] font-medium leading-none">
+                  Conjunto em Lago Verde - GO
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="flex flex-col gap-2.5">
+        <div class="flex items-center justify-between px-1">
+          <h2 class="text-[13px] font-bold text-text-muted uppercase tracking-wider">Minha frequência</h2>
+          <span class="text-[13px] font-medium text-text-muted">últimos 3 meses</span>
+        </div>
+
+        <div class="bg-white rounded-[24px] border border-[#e6e8ec] p-5 flex flex-col gap-4">
+          
+          <div class="flex items-baseline justify-between">
+            <div class="text-[32px] font-bold text-[#1a1c21] tracking-tight tabular-nums leading-none">80%</div>
+            <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-status-green-bg text-status-green text-[13px] font-semibold">
+              Regular
+            </span>
+          </div>
+
+          
+          <div class="w-full flex flex-col gap-2">
+            <div class="w-full h-2.5 rounded-full bg-gray-100 flex overflow-hidden">
+              <div class="bg-[#17694f] h-full" style="width: 80%;"></div>
+              <div class="bg-[#9a4a00] h-full" style="width: 10%;"></div>
+              <div class="bg-[#b3123a] h-full" style="width: 10%;"></div>
+            </div>
+            <div class="text-[13px] text-text-muted font-medium">
+              8 presenças · 1 justificada · 1 falta
+            </div>
+          </div>
+
+          
+          <div class="mt-2 pt-3 border-t border-[#e6e8ec] flex flex-col divide-y divide-[#e6e8ec]">
+            
+            <div class="py-3 flex items-center justify-between first:pt-0">
+              <div class="text-[16px] font-semibold text-[#1a1c21] tabular-nums">21/11</div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-status-green-bg text-status-green text-[13px] font-semibold">
+                Presente
+              </span>
+            </div>
+
+            
+            <div class="py-3 flex items-center justify-between">
+              <div class="text-[16px] font-semibold text-[#1a1c21] tabular-nums">14/11</div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-status-amber-bg text-status-amber text-[13px] font-semibold">
+                Justificada
+              </span>
+            </div>
+
+            
+            <div class="py-3 flex items-center justify-between">
+              <div class="text-[16px] font-semibold text-[#1a1c21] tabular-nums">07/11</div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-status-red-bg text-status-red text-[13px] font-semibold">
+                Falta
+              </span>
+            </div>
+
+            
+            <div class="py-3 flex items-center justify-between last:pb-0">
+              <div class="text-[16px] font-semibold text-[#1a1c21] tabular-nums">31/10</div>
+              <div class="flex items-center gap-2">
+                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-[#eceef2] text-[#4a4f59] text-[12px] font-medium">
+                  Temporária · Coral de Lago Verde - GO
+                </span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-status-green-bg text-status-green text-[13px] font-semibold">
+                  Presente
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <div class="flex justify-center">
+        
+      </div>
+
+      
+      <div class="flex justify-center pb-2">
+        <button class="min-h-[48px] px-6 text-[14px] font-medium text-text-muted hover:text-status-red transition-colors active:bg-gray-100 rounded-full">
+          Sair do coral
+        </button>
+      </div>
+
+    </main>
+
+    
+    
+  </div></div><div data-variante="regente" data-p4r hidden><div class="max-w-[390px] mx-auto min-h-screen pb-6"><header class="px-5 pt-5 pb-3 flex items-center gap-2"><button type="button" aria-label="Voltar" class="w-12 h-12 -ml-3 rounded-full flex items-center justify-center"><i class="ph ph-arrow-left text-[24px]"></i></button><div class="flex-1"><h1 class="text-[22px] font-bold leading-tight">Coral</h1><p class="text-[14px] text-[#5c616b]">Pedra Alta - MG</p></div><span class="inline-flex items-center gap-1.5 text-[12px] px-2.5 py-0.5 font-semibold rounded-full whitespace-nowrap" style="color:#052fae;background:#eef2fd">Regente</span></header><section class="mx-5 mt-2 bg-white rounded-[24px] border border-[#e6e8ec] shadow-[0_2px_10px_rgba(0,0,0,0.04)] p-5"><div class="flex items-center justify-between"><p class="text-[13px] font-semibold uppercase tracking-wider text-[#5c616b]">Ensaio de hoje</p><span class="inline-flex items-center gap-1.5 text-[12px] px-2.5 py-0.5 font-semibold rounded-full whitespace-nowrap" style="color:#17694f;background:#e3f3ec"><span class="w-1.5 h-1.5 rounded-full" style="background:#17694f"></span>Hoje</span></div><p class="mt-1 text-[28px] font-bold tabular-nums">19:00 às 21:00</p><p class="text-[15px] text-[#5c616b]">Salão principal</p><div class="mt-3 rounded-[14px] bg-[#eef2fd] px-3 py-2 text-[15px] text-[#052fae] flex items-center gap-2"><i class="ph ph-clock"></i><span><b>Chamada aberta</b> por Débora Lins · aceita até 19:35</span></div><button type="button" class="mt-4 w-full h-16 rounded-full bg-[#052fae] text-white text-[18px] font-bold flex items-center justify-center gap-2"><i class="ph ph-map-pin text-[24px]"></i>Estou aqui</button><p class="mt-3 text-[14px] text-[#5c616b] text-center">Usamos sua localização só neste toque.</p><button type="button" class="mt-3 w-full h-[52px] rounded-full border border-[#d7dae0] bg-white text-[16px] font-semibold flex items-center justify-center gap-2"><i class="ph ph-list-checks text-[20px]"></i>Ver chamada</button></section><p class="px-5 mt-5 mb-2 text-[13px] font-semibold uppercase tracking-wider text-[#5c616b]">Para você resolver</p><div class="mx-5 bg-white rounded-[24px] border border-[#e6e8ec] divide-y divide-[#e6e8ec] overflow-hidden"><a href="#" class="h-[56px] px-4 flex items-center gap-3"><span class="w-8 h-8 rounded-full bg-[#f6f7f9] flex items-center justify-center"><i class="ph ph-handshake text-[18px]"></i></span><span class="flex-1 text-[15px] font-medium">Convite de ensaio conjunto</span><span class="inline-flex items-center gap-1 text-[12px] font-semibold px-2.5 py-0.5 rounded-full whitespace-nowrap" style="color:#9a4a00;background:#fff0de"><i class="ph ph-hourglass-medium text-[13px]"></i>vence em 40 min</span><span class="min-w-[22px] h-[22px] px-1.5 rounded-full text-[12px] font-semibold bg-[#fff0de] text-[#9a4a00] flex items-center justify-center tabular-nums">1</span><i class="ph ph-caret-right text-[16px] text-[#5c616b]"></i></a><a href="#" class="h-[56px] px-4 flex items-center gap-3"><span class="w-8 h-8 rounded-full bg-[#f6f7f9] flex items-center justify-center"><i class="ph ph-note-pencil text-[18px]"></i></span><span class="flex-1 text-[15px] font-medium">Justificativas</span><span class="inline-flex items-center gap-1 text-[12px] font-medium px-2.5 py-0.5 rounded-full whitespace-nowrap bg-[#eceef2] text-[#4a4f59]"><i class="ph ph-hourglass-medium text-[13px]"></i>vence em 3 h</span><span class="min-w-[22px] h-[22px] px-1.5 rounded-full text-[12px] font-semibold bg-[#fff0de] text-[#9a4a00] flex items-center justify-center tabular-nums">2</span><i class="ph ph-caret-right text-[16px] text-[#5c616b]"></i></a><a href="#" class="h-[56px] px-4 flex items-center gap-3"><span class="w-8 h-8 rounded-full bg-[#f6f7f9] flex items-center justify-center"><i class="ph ph-user-plus text-[18px]"></i></span><span class="flex-1 text-[15px] font-medium">Pedidos para o coral</span><span class="min-w-[22px] h-[22px] px-1.5 rounded-full text-[12px] font-semibold bg-[#fff0de] text-[#9a4a00] flex items-center justify-center tabular-nums">2</span><i class="ph ph-caret-right text-[16px] text-[#5c616b]"></i></a></div><div class="mx-5 mt-4"><button type="button" class="w-full h-[52px] rounded-full border border-[#d7dae0] bg-white text-[16px] font-semibold flex items-center justify-center gap-2"><i class="ph ph-calendar-plus text-[20px]"></i>Marcar ensaio</button><p class="mt-2 text-[14px] text-[#5c616b] text-center">Para mudar ou cancelar um ensaio, fale com o admin da congregação.</p></div><p class="px-5 mt-5 mb-2 text-[13px] font-semibold uppercase tracking-wider text-[#5c616b]">Próximos ensaios</p><div class="mx-5 bg-white rounded-[24px] border border-[#e6e8ec] divide-y divide-[#e6e8ec] overflow-hidden"><a href="#" class="p-4 flex items-center gap-3.5"><span class="w-14 h-14 rounded-2xl bg-[#eef0f4] flex flex-col items-center justify-center shrink-0"><b class="text-[18px] leading-none tabular-nums">05</b><span class="text-[11px] font-bold text-[#5c616b] uppercase mt-0.5">DEZ</span></span><div class="flex-1 min-w-0"><p class="text-[16px] font-semibold">Sáb · 19:00 às 21:00</p><p class="text-[14px] text-[#5c616b]">Ensaio ordinário</p></div><i class="ph ph-caret-right text-[18px] text-[#5c616b]"></i></a><a href="#" class="p-4 flex items-center gap-3.5"><span class="w-14 h-14 rounded-2xl bg-[#eef0f4] flex flex-col items-center justify-center shrink-0"><b class="text-[18px] leading-none tabular-nums">12</b><span class="text-[11px] font-bold text-[#5c616b] uppercase mt-0.5">DEZ</span></span><div class="flex-1 min-w-0"><p class="text-[16px] font-semibold">Sáb · 15:00 às 17:00</p><div class="mt-1"><span class="inline-flex items-center text-[12px] font-medium px-2.5 py-0.5 rounded-full bg-[#eceef2] text-[#4a4f59] whitespace-nowrap">Conjunto em Lago Verde - GO</span></div></div><i class="ph ph-caret-right text-[18px] text-[#5c616b]"></i></a></div><p class="px-5 mt-4 text-[14px] text-[#5c616b]">Você é regente sem ser coralista: marca presença como "Regente", não leva falta e não tem frequência.</p><div class="h-6"></div></div></div><nav data-barra-app class="fixed bottom-0 left-0 w-full max-w-[390px] h-[72px] bg-white border-t border-[#e6e8ec] shadow-[0_-4px_12px_rgba(0,0,0,0.05)] px-2 flex items-center justify-around z-30"><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-house text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Início</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1"><div class="w-12 h-7 bg-[#eef2fd] rounded-full flex items-center justify-center text-[#052fae]"><i class="ph ph-calendar-blank text-[20px]"></i></div><span class="text-[11px] font-bold text-[#052fae] mt-0.5">Agenda</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-book-open text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Hinos</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-megaphone text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Avisos</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-user text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Perfil</span></button></nav><div style="height:88px"></div><script data-p4>(function(){function mostra(){var h=location.hash.slice(1);var tem=h&&document.querySelector('[data-variante="'+h+'"]');document.querySelectorAll("[data-variante]").forEach(function(e){e.hidden=e.getAttribute("data-variante")!==(tem?h:"padrao");});}mostra();addEventListener("hashchange",mostra);})();</script></body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrada e segurança · Parte 2 · Painel web (administração) · Apostolic HUB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/doc.css">
+<link rel="icon" href="assets/logo.png">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="index.html"><img src="assets/logo.png" alt="" width="28" height="28"><span>Apostolic HUB</span></a>
+    <span class="topo-sub"><a href="index.html">Todas as telas</a></span>
+  </div>
+</header>
+<main class="grupo">
+  <nav class="trilha" aria-label="Trilha"><a href="index.html">Início</a> <span>/</span> <a href="index.html#web">Parte 2 · Painel web (administração)</a> <span>/</span> <b>Entrada e segurança</b></nav>
+  <h1>Entrada e segurança</h1>
+  <p class="intro">Entrar no painel, recuperar a senha, a verificação em duas etapas e o próprio perfil.</p>
+  <p class="conta">6 telas</p>
+  <details class="sumario"><summary>Telas deste grupo</summary><ol><li><a href="#web-login">Entrar no painel</a></li><li><a href="#web-recuperar-senha">Recuperar senha</a></li><li><a href="#web-termo-mudou">O termo de uso mudou</a></li><li><a href="#web-ativar-2fa">Ativar a verificação em duas etapas</a></li><li><a href="#web-meu-perfil">Meu perfil</a></li><li><a href="#web-trocar-email">Trocar e-mail</a></li></ol></details>
+  <article class="tela web" id="web-login">
+  <div class="tela-texto">
+    <h3><a href="#web-login">Entrar no painel</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-admin">admin da congregação</span><span class="papel p-super">super admin</span></p>
+    <p class="faz">Aqui o admin da congregação e o super admin entram no painel com o mesmo e-mail e a mesma senha do aplicativo. Membro que não administra nada não entra: o painel manda usar o aplicativo. Depois de muitas tentativas erradas, o botão trava por alguns segundos, mostra a contagem e volta sozinho. Quem tem a verificação em duas etapas (um código do celular além da senha) ligada digita também o código.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Primeira tela. Leva ao Início ou, se for o caso, ao aviso de termo novo ou à ativação da verificação em duas etapas. &quot;Esqueci minha senha&quot; leva a Recuperar senha.</p>
+    <p class="abrir"><a href="telas/web-login/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><div class="p-web"><figure class="pc"><a class="zoomavel " href="telas/web-login/print.png"><img src="telas/web-login/print.png" alt="Print da tela Entrar no painel" loading="lazy"></a><figcaption>No computador</figcaption></figure><figure class="cel"><a class="zoomavel " href="telas/web-login/print-400.png"><img src="telas/web-login/print-400.png" alt="Print da tela Entrar no painel" loading="lazy"></a><figcaption>No celular</figcaption></figure></div></div>
+  
+</article>
+<article class="tela web" id="web-recuperar-senha">
+  <div class="tela-texto">
+    <h3><a href="#web-recuperar-senha">Recuperar senha</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-admin">admin da congregação</span><span class="papel p-super">super admin</span></p>
+    <p class="faz">Aqui a pessoa informa o e-mail da conta e recebe um link para criar uma senha nova. A resposta é sempre a mesma, tenha ou não conta com aquele e-mail. Depois de muitas tentativas, o botão trava por um tempo e volta sozinho.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Vem do link &quot;Esqueci minha senha&quot; do login; &quot;Voltar para o login&quot; retorna.</p>
+    <p class="abrir"><a href="telas/web-recuperar-senha/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><div class="p-web"><figure class="pc"><a class="zoomavel " href="telas/web-recuperar-senha/print.png"><img src="telas/web-recuperar-senha/print.png" alt="Print da tela Recuperar senha" loading="lazy"></a><figcaption>No computador</figcaption></figure><figure class="cel"><a class="zoomavel " href="telas/web-recuperar-senha/print-400.png"><img src="telas/web-recuperar-senha/print-400.png" alt="Print da tela Recuperar senha" loading="lazy"></a><figcaption>No celular</figcaption></figure></div></div>
+  
+</article>
+<article class="tela web" id="web-termo-mudou">
+  <div class="tela-texto">
+    <h3><a href="#web-termo-mudou">O termo de uso mudou</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-admin">admin da congregação</span><span class="papel p-super">super admin</span></p>
+    <p class="faz">Aparece quando o termo de uso ganhou uma versão nova e a pessoa ainda não aceitou. Antes de usar qualquer tela do painel, ela pode ler o termo, aceitar e seguir para onde ia, ou sair. A tela mostra com qual e-mail a pessoa entrou, para quem divide o computador.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Aparece logo depois do login, antes de qualquer outra tela; &quot;Aceitar&quot; leva à página que a pessoa queria abrir.</p>
+    <p class="abrir"><a href="telas/web-termo-mudou/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><div class="p-web"><figure class="pc"><a class="zoomavel " href="telas/web-termo-mudou/print.png"><img src="telas/web-termo-mudou/print.png" alt="Print da tela O termo de uso mudou" loading="lazy"></a><figcaption>No computador</figcaption></figure><figure class="cel"><a class="zoomavel " href="telas/web-termo-mudou/print-400.png"><img src="telas/web-termo-mudou/print-400.png" alt="Print da tela O termo de uso mudou" loading="lazy"></a><figcaption>No celular</figcaption></figure></div></div>
+  
+</article>
+<article class="tela web" id="web-ativar-2fa">
+  <div class="tela-texto">
+    <h3><a href="#web-ativar-2fa">Ativar a verificação em duas etapas</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-admin">admin da congregação</span><span class="papel p-super">super admin</span></p>
+    <p class="faz">Aqui a pessoa liga a verificação em duas etapas (um código do celular além da senha). Para o super admin ela é obrigatória: enquanto não ativar, só consegue usar esta parte do Meu perfil, e o resto fica travado com o aviso &quot;Ative a verificação em duas etapas para continuar&quot;. Basta ler o código da tela com um aplicativo autenticador do celular e digitar os 6 números; no fim aparecem os códigos de recuperação, para guardar longe do celular. Para o admin da congregação é opcional e usa a mesma janela.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Abre pelo botão &quot;Ativar&quot; no Meu perfil; o super admin sem verificação é levado direto para cá.</p>
+    <p class="abrir"><a href="telas/web-ativar-2fa/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><div class="p-web"><figure class="pc"><a class="zoomavel " href="telas/web-ativar-2fa/print.png"><img src="telas/web-ativar-2fa/print.png" alt="Print da tela Ativar a verificação em duas etapas" loading="lazy"></a><figcaption>No computador</figcaption></figure><figure class="cel"><a class="zoomavel " href="telas/web-ativar-2fa/print-400.png"><img src="telas/web-ativar-2fa/print-400.png" alt="Print da tela Ativar a verificação em duas etapas" loading="lazy"></a><figcaption>No celular</figcaption></figure></div></div>
+  
+</article>
+<article class="tela web" id="web-meu-perfil">
+  <div class="tela-texto">
+    <h3><a href="#web-meu-perfil">Meu perfil</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-admin">admin da congregação</span><span class="papel p-super">super admin</span></p>
+    <p class="faz">Aqui a pessoa muda o nome e o aniversário (dia e mês bastam), vê os papéis que tem, troca a senha e cuida da verificação em duas etapas. Também vê onde a conta está conectada (painel e celulares) e pode sair de um aparelho ou de todos os outros, o que pede a senha. Trocar a senha desconecta as outras sessões e os celulares. Para mudar de congregação, o caminho é pedir pelo aplicativo.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Abre pelo item &quot;Meu perfil&quot; no rodapé do menu ou pelo avatar no topo. Daqui saem Trocar e-mail e Ativar a verificação em duas etapas.</p>
+    <p class="abrir"><a href="telas/web-meu-perfil/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><div class="p-web"><figure class="pc"><a class="zoomavel " href="telas/web-meu-perfil/print.png"><img src="telas/web-meu-perfil/print.png" alt="Print da tela Meu perfil" loading="lazy"></a><figcaption>No computador</figcaption></figure><figure class="cel"><a class="zoomavel " href="telas/web-meu-perfil/print-400.png"><img src="telas/web-meu-perfil/print-400.png" alt="Print da tela Meu perfil" loading="lazy"></a><figcaption>No celular</figcaption></figure></div></div>
+  <div class="vars"><p class="vars-t">Outros estados desta tela</p><div class="vars-g web"><figure><a class="zoomavel " href="telas/web-meu-perfil/print-admin.png"><img src="telas/web-meu-perfil/print-admin.png" alt="Print da tela Meu perfil" loading="lazy"></a><figcaption>visto pelo admin da congregação, com a verificação em duas etapas desligada e o botão Ativar · <a href="telas/web-meu-perfil/index.html#admin" target="_blank" rel="noopener">abrir</a></figcaption></figure></div></div>
+</article>
+<article class="tela web" id="web-trocar-email">
+  <div class="tela-texto">
+    <h3><a href="#web-trocar-email">Trocar e-mail</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-admin">admin da congregação</span><span class="papel p-super">super admin</span></p>
+    <p class="faz">Aparece quando a pessoa clica em &quot;Mudar&quot; ao lado do e-mail, no Meu perfil. Ela informa o e-mail novo e a senha atual; o sistema manda um link para o e-mail novo, que vale por 60 minutos, e avisa o e-mail antigo. O e-mail só muda depois que ela confirmar pelo link.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Abre a partir do Meu perfil e volta para ele.</p>
+    <p class="abrir"><a href="telas/web-trocar-email/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><div class="p-web"><figure class="pc"><a class="zoomavel " href="telas/web-trocar-email/print.png"><img src="telas/web-trocar-email/print.png" alt="Print da tela Trocar e-mail" loading="lazy"></a><figcaption>No computador</figcaption></figure><figure class="cel"><a class="zoomavel " href="telas/web-trocar-email/print-400.png"><img src="telas/web-trocar-email/print-400.png" alt="Print da tela Trocar e-mail" loading="lazy"></a><figcaption>No celular</figcaption></figure></div></div>
+  
+</article>
+
+  <nav class="vizinhos" aria-label="Outros grupos">
+    <a class="ant" href="app-estados.html"><small>Anterior</small>Estados gerais</a>
+    <a class="prox" href="web-inicio.html"><small>Próximo</small>Início do painel</a>
+  </nav>
+</main>
+<footer class="rodape"><p>Protótipo de telas · dados fictícios · atualizado em 29/11/2026</p></footer>
+<div class="zoom" id="zoom" hidden><button type="button" aria-label="Fechar">×</button><img alt=""></div>
+<script src="assets/doc.js"></script>
+</body>
+</html>

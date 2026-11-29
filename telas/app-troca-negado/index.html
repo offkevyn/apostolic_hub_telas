@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apostolic HUB - Trocar de congregação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {"background":"#f6f7f9","surface-bright":"#ffffff","surface-dim":"#e6e8ec","surface-container-lowest":"#ffffff","surface-container-low":"#f6f7f9","surface-container":"#eef0f4","surface-container-high":"#e6e8ec","surface-container-highest":"#d7dae0","on-surface":"#1a1c21","on-background":"#1a1c21","on-surface-variant":"#5c616b","outline":"#d7dae0","outline-variant":"#e6e8ec","inverse-surface":"#1a1c21","secondary":"#5c616b","on-error-container":"#b3123a","error":"#b3123a","error-container":"#fce6ec","primary":"#052fae","primary-container":"#052fae","on-primary":"#ffffff","on-primary-container":"#ffffff","secondary-container":"#eef0f4","on-secondary-container":"#1a1c21","on-secondary":"#ffffff","tertiary":"#ffd700","on-error":"#ffffff","surface-tint":"#052fae","inverse-on-surface":"#f6f7f9",
+            brand: '#052fae',
+            'brand-container': '#eef2fd',
+            'brand-dark': '#03217d',
+            page: '#f6f7f9',
+            surface: '#ffffff',
+            'surface-variant': '#eef0f4',
+            border: '#e6e8ec',
+            'border-strong': '#d7dae0',
+            text: '#1a1c21',
+            muted: '#5c616b'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f6f7f9;
+      color: #1a1c21;
+      -webkit-font-smoothing: antialiased;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .mobile-frame {
+      width: 390px;
+      min-height: 100vh;
+      background-color: #f6f7f9;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 40px rgba(0,0,0,0.06);
+    }
+  </style>
+<style id="sem-barra-rolagem">html{scrollbar-width:none}html::-webkit-scrollbar{display:none}</style></head>
+<body class="bg-gray-100 flex justify-center min-h-screen">
+
+  <div class="mobile-frame">
+    
+    <header class="sticky top-0 z-20 bg-[#f6f7f9] px-5 pt-12 pb-4 flex items-center gap-3">
+      <button type="button" aria-label="Voltar" class="w-12 h-12 -ml-2 rounded-full flex items-center justify-center text-[#1a1c21] hover:bg-[#eef0f4] active:bg-[#e6e8ec] transition-colors">
+        <i class="ph ph-arrow-left text-[24px]"></i>
+      </button>
+      <h1 class="text-[22px] font-bold leading-tight text-[#1a1c21] tracking-tight">Trocar de congregação</h1>
+    </header>
+
+    
+    <main class="flex-1 px-5 pt-2 pb-28 flex flex-col gap-5"><section class="bg-white rounded-[24px] border border-[#e6e8ec] p-5"><div class="flex items-start justify-between gap-3"><span class="text-[13px] font-semibold text-[#5c616b]">Seu pedido</span><span class="inline-flex items-center gap-1.5 text-[13px] font-semibold px-3 py-1 rounded-full shrink-0" style="color:#b3123a;background:#fce6ec"><span class="w-1.5 h-1.5 rounded-full" style="background:#b3123a"></span>Negado</span></div><div class="mt-3 flex items-center gap-2 text-[16px] text-[#1a1c21] font-medium flex-wrap"><span>Pedra Alta - MG</span><i class="ph ph-arrow-right text-[18px] text-[#5c616b]"></i><span>Lago Verde - GO</span></div><div class="mt-4 flex items-center gap-2 text-[13px] text-[#5c616b]"><span class="w-6 h-6 rounded-full bg-[#eef2fd] text-[#052fae] text-[10px] font-bold flex items-center justify-center">RC</span><span><b class="font-semibold text-[#1a1c21]">Você</b> · 18/11/2026</span></div><div class="mt-2 rounded-[16px] rounded-tl-[6px] bg-[#f6f7f9] p-4 text-[15px] text-[#1a1c21] leading-relaxed">Mudei para Lago Verde a trabalho em outubro.</div><div class="mt-4 pl-4 border-l-2 border-[#e6e8ec]"><div class="flex items-center gap-2 text-[13px] text-[#5c616b]"><span class="w-6 h-6 rounded-full bg-[#eceef2] text-[#4a4f59] flex items-center justify-center"><i class="ph ph-church text-[14px]"></i></span><span><b class="font-semibold text-[#1a1c21]">Resposta de Lago Verde - GO</b> · 20/11/2026</span></div><div class="mt-2 rounded-[16px] rounded-tl-[6px] p-4 text-[15px] leading-relaxed bg-[#fce6ec]/50 text-[#1a1c21]">Procure a secretaria de Lago Verde antes, para combinarmos a sua vinda.</div></div></section><p class="text-[15px] text-[#5c616b] leading-relaxed">Você continua em <b class="text-[#1a1c21]">Pedra Alta - MG</b> e pode fazer um pedido novo quando quiser.</p><button type="button" class="w-full h-[52px] rounded-full bg-[#052fae] text-white text-[16px] font-bold">Fazer novo pedido</button></main>
+
+    
+    
+  </div>
+
+<nav data-barra-app class="fixed bottom-0 left-0 w-full max-w-[390px] h-[72px] bg-white border-t border-[#e6e8ec] shadow-[0_-4px_12px_rgba(0,0,0,0.05)] px-2 flex items-center justify-around z-30"><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-house text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Início</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-calendar-blank text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Agenda</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-book-open text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Hinos</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-megaphone text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Avisos</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1"><div class="w-12 h-7 bg-[#eef2fd] rounded-full flex items-center justify-center text-[#052fae]"><i class="ph ph-user text-[20px]"></i></div><span class="text-[11px] font-bold text-[#052fae] mt-0.5">Perfil</span></button></nav><div style="height:88px"></div></body>
+</html>

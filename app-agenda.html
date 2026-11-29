@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda e eventos · Parte 1 · Aplicativo (celular) · Apostolic HUB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/doc.css">
+<link rel="icon" href="assets/logo.png">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="index.html"><img src="assets/logo.png" alt="" width="28" height="28"><span>Apostolic HUB</span></a>
+    <span class="topo-sub"><a href="index.html">Todas as telas</a></span>
+  </div>
+</header>
+<main class="grupo">
+  <nav class="trilha" aria-label="Trilha"><a href="index.html">Início</a> <span>/</span> <a href="index.html#app">Parte 1 · Aplicativo (celular)</a> <span>/</span> <b>Agenda e eventos</b></nav>
+  <h1>Agenda e eventos</h1>
+  <p class="intro">Os eventos e ensaios da congregação, e a resposta &quot;Você vai?&quot;.</p>
+  <p class="conta">4 telas</p>
+  <details class="sumario"><summary>Telas deste grupo</summary><ol><li><a href="#app-agenda">Agenda</a></li><li><a href="#app-evento">Detalhe do evento</a></li><li><a href="#app-evento-cancelado">Evento cancelado</a></li><li><a href="#app-evento-passado">Evento que já aconteceu</a></li></ol></details>
+  <article class="tela app" id="app-agenda">
+  <div class="tela-texto">
+    <h3><a href="#app-agenda">Agenda</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-membro">membro</span><span class="papel p-coralista">coralista</span><span class="papel p-regente">regente</span></p>
+    <p class="faz">Lista, por mês, os eventos da congregação e, para quem é do coral, os ensaios. Dá para filtrar por eventos, ensaios ou o que a pessoa já respondeu. Evento cancelado continua na lista até a data, com o selo &quot;Cancelado&quot;; ensaio conjunto em outra congregação aparece com a marca &quot;Convidado&quot;. Qualquer pessoa pode ver os eventos que já passaram; o regente vê também os ensaios passados do coral.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Chega-se pela aba Agenda; tocar num evento abre o detalhe do evento, e tocar num ensaio abre o detalhe do ensaio.</p>
+    <p class="abrir"><a href="telas/app-agenda/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><figure class="p-app"><a class="zoomavel " href="telas/app-agenda/print.png"><img src="telas/app-agenda/print.png" alt="Print da tela Agenda" loading="lazy"></a></figure></div>
+  <div class="vars"><p class="vars-t">Outros estados desta tela</p><div class="vars-g app"><figure><a class="zoomavel " href="telas/app-agenda/print-outro-fuso.png"><img src="telas/app-agenda/print-outro-fuso.png" alt="Print da tela Agenda" loading="lazy"></a><figcaption>pessoa de uma congregação com outro fuso: evento da igreja toda mostra &quot;(horário de Brasília)&quot; · <a href="telas/app-agenda/index.html#outro-fuso" target="_blank" rel="noopener">abrir</a></figcaption></figure></div></div>
+</article>
+<article class="tela app" id="app-evento">
+  <div class="tela-texto">
+    <h3><a href="#app-evento">Detalhe do evento</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-membro">membro</span></p>
+    <p class="faz">Mostra as fotos do evento (até 5), data, horário, endereço com &quot;Como chegar&quot;, quem organiza, as congregações convidadas e a descrição. Quem participa responde &quot;Você vai?&quot; com Vou, Talvez ou Não vou, e pode mudar a resposta até o evento começar.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Chega-se pela Agenda, pelo Início ou pela página da congregação.</p>
+    <p class="abrir"><a href="telas/app-evento/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><figure class="p-app"><a class="zoomavel " href="telas/app-evento/print.png"><img src="telas/app-evento/print.png" alt="Print da tela Detalhe do evento" loading="lazy"></a></figure></div>
+  <div class="vars"><p class="vars-t">Outros estados desta tela</p><div class="vars-g app"><figure><a class="zoomavel " href="telas/app-evento/print-igreja-toda.png"><img src="telas/app-evento/print-igreja-toda.png" alt="Print da tela Detalhe do evento" loading="lazy"></a><figcaption>evento da igreja toda (ex.: Natal) · <a href="telas/app-evento/index.html#igreja-toda" target="_blank" rel="noopener">abrir</a></figcaption></figure><figure><a class="zoomavel " href="telas/app-evento/print-nao-participa.png"><img src="telas/app-evento/print-nao-participa.png" alt="Print da tela Detalhe do evento" loading="lazy"></a><figcaption>evento de outra congregação que não convidou a sua: sem o &quot;Você vai?&quot; · <a href="telas/app-evento/index.html#nao-participa" target="_blank" rel="noopener">abrir</a></figcaption></figure></div></div>
+</article>
+<article class="tela app" id="app-evento-cancelado">
+  <div class="tela-texto">
+    <h3><a href="#app-evento-cancelado">Evento cancelado</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-membro">membro</span></p>
+    <p class="faz">Mesmo detalhe do evento, com a faixa &quot;Evento cancelado&quot; e sem os botões de resposta. Mostra a data do cancelamento e o que a pessoa tinha respondido, que fica guardado.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Chega-se pela Agenda ou pelo aviso de cancelamento.</p>
+    <p class="abrir"><a href="telas/app-evento-cancelado/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><figure class="p-app"><a class="zoomavel " href="telas/app-evento-cancelado/print.png"><img src="telas/app-evento-cancelado/print.png" alt="Print da tela Evento cancelado" loading="lazy"></a></figure></div>
+  
+</article>
+<article class="tela app" id="app-evento-passado">
+  <div class="tela-texto">
+    <h3><a href="#app-evento-passado">Evento que já aconteceu</a></h3>
+    <p class="quem"><span class="rot">Quem vê:</span> <span class="papel p-membro">membro</span></p>
+    <p class="faz">Mesmo detalhe do evento, com a faixa &quot;Este evento já aconteceu&quot;. A pessoa vê a resposta que deu, mas não pode mais mudar.</p>
+    <p class="caminho"><span class="rot">Caminho:</span> Chega-se pela Agenda, em eventos passados.</p>
+    <p class="abrir"><a href="telas/app-evento-passado/index.html" target="_blank" rel="noopener">Abrir a tela interativa</a></p>
+  </div>
+  <div class="tela-prints"><figure class="p-app"><a class="zoomavel " href="telas/app-evento-passado/print.png"><img src="telas/app-evento-passado/print.png" alt="Print da tela Evento que já aconteceu" loading="lazy"></a></figure></div>
+  
+</article>
+
+  <nav class="vizinhos" aria-label="Outros grupos">
+    <a class="ant" href="app-inicio.html"><small>Anterior</small>Início</a>
+    <a class="prox" href="app-avisos.html"><small>Próximo</small>Avisos e notificações</a>
+  </nav>
+</main>
+<footer class="rodape"><p>Protótipo de telas · dados fictícios · atualizado em 29/11/2026</p></footer>
+<div class="zoom" id="zoom" hidden><button type="button" aria-label="Fechar">×</button><img alt=""></div>
+<script src="assets/doc.js"></script>
+</body>
+</html>

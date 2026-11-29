@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apostolic HUB - Login</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#052fae',
+              light: '#2d5adf',
+              container: '#eef2fd',
+            },
+            yellowBar: '#ffd700',
+            bgPage: '#f6f7f9',
+            surface: '#ffffff',
+            darkText: '#1a1c21',
+            mutedText: '#5c616b',
+            outlineBorder: '#d7dae0',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'card-float': '0 20px 40px -15px rgba(26, 28, 33, 0.08), 0 0 1px 1px rgba(26, 28, 33, 0.04)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f6f7f9;
+      color: #1a1c21;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+<style id="sem-barra-rolagem">html{scrollbar-width:none}html::-webkit-scrollbar{display:none}</style></head>
+<body class="w-full min-h-[900px] relative overflow-hidden flex flex-col items-center justify-center bg-bgPage">
+
+
+  
+  <main class="relative z-10 flex flex-col items-center w-full px-4"><div class="w-full max-w-[420px] bg-white rounded-[24px] shadow-card-float p-6 sm:p-8 flex flex-col"><img alt="" class="w-12 h-12 object-contain mx-auto" src="../_assets/logo_blue.png"/><h1 class="mt-4 text-[22px] font-bold text-darkText text-center">Recuperar senha</h1><p class="mt-2 text-[15px] text-mutedText text-center">Informe o e-mail da sua conta. Vamos mandar um link para criar uma senha nova.</p><label class="mt-6 text-[12px] font-semibold text-darkText">E-mail<span class="text-[#b3123a] ml-0.5">*</span></label><input class="mt-1.5 w-full h-12 px-3.5 border border-outlineBorder rounded-[12px] text-[15px]" value="marta.quintela@exemplo.com"/><p class="so-limite mt-1.5 flex items-start gap-1.5 text-[13px] text-[#9a4a00]" role="alert"><i class="ph ph-clock text-[16px] mt-px"></i><span>Muitas tentativas. Tente de novo em 12 minutos.</span></p><button id="btn-limite" type="button" class="mt-6 w-full h-12 bg-brand text-white font-semibold text-[15px] rounded-[12px]">Enviar link</button><a href="#" class="mt-4 text-center text-[14px] font-medium text-brand">Voltar para o login</a></div><p class="mt-6 text-center text-[13px] text-mutedText">Se o e-mail tiver conta, o link chega em alguns minutos. Confira também o spam.</p></main>
+
+  <script>
+    function togglePassword() {
+      const passwordInput = document.getElementById('password');
+      const eyeIcon = document.getElementById('eye-icon');
+      if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        eyeIcon.className = 'ph ph-eye-slash text-[20px]';
+      } else {
+        passwordInput.type = 'password';
+        eyeIcon.className = 'ph ph-eye text-[20px]';
+      }
+    }
+  </script>
+<script data-p0>
+(function(){var b=document.getElementById('btn-limite'),fim=720;
+function mmss(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+function libera(){b.disabled=false;b.className="mt-6 w-full h-12 bg-brand hover:bg-[#2d5adf] active:bg-[#03217d] text-white font-semibold text-[15px] rounded-[12px] transition-colors flex items-center justify-center";b.textContent="Enviar link";
+document.querySelectorAll('.so-limite').forEach(function(e){e.remove();});}
+if(location.hash==='#normal'){libera();return;}
+b.disabled=true;b.className="mt-6 w-full h-12 bg-[#eef0f4] text-[#5c616b] font-semibold text-[15px] rounded-[12px] flex items-center justify-center gap-2 cursor-not-allowed";
+function tick(){if(fim<=0){libera();return;}b.innerHTML='<i class="ph ph-clock text-[20px]"></i><span class="tabular-nums">Tentar de novo em '+mmss(fim)+'</span>';if(anda){fim--;setTimeout(tick,1000);}}var anda=false;tick();function corre(){if(anda)return;anda=true;fim--;setTimeout(tick,1000);}['pointermove','pointerdown','keydown'].forEach(function(t){addEventListener(t,corre);});})();
+</script>
+</body>
+</html>

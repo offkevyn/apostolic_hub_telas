@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apostolic HUB - Criar conta</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {"background":"#f6f7f9","surface":"#ffffff","surface-bright":"#ffffff","surface-dim":"#e6e8ec","surface-container-lowest":"#ffffff","surface-container-low":"#f6f7f9","surface-container":"#eef0f4","surface-container-high":"#e6e8ec","surface-container-highest":"#d7dae0","surface-variant":"#eef0f4","on-surface":"#1a1c21","on-background":"#1a1c21","on-surface-variant":"#5c616b","outline":"#d7dae0","outline-variant":"#e6e8ec","inverse-surface":"#1a1c21","secondary":"#5c616b","on-error-container":"#b3123a","error":"#b3123a","error-container":"#fce6ec","primary":"#052fae","primary-container":"#052fae","on-primary":"#ffffff","on-primary-container":"#ffffff","secondary-container":"#eef0f4","on-secondary-container":"#1a1c21","on-secondary":"#ffffff","tertiary":"#ffd700","on-error":"#ffffff","surface-tint":"#052fae","inverse-on-surface":"#f6f7f9",
+            brand: '#052fae',
+            'brand-dark': '#03217d',
+            'surface-page': '#f6f7f9',
+            'surface-card': '#ffffff',
+            'border-subtle': '#e6e8ec',
+            'border-field': '#d7dae0',
+            'text-primary': '#1a1c21',
+            'text-muted': '#5c616b'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f6f7f9;
+      color: #1a1c21;
+      -webkit-font-smoothing: antialiased;
+    }
+    input::placeholder {
+      color: #9da3af;
+      font-size: 16px;
+    }
+  </style>
+<style id="sem-barra-rolagem">html{scrollbar-width:none}html::-webkit-scrollbar{display:none}</style></head>
+<body class="bg-surface-page min-h-screen flex justify-center selection:bg-blue-100">
+
+  
+  <main class="w-full max-w-[390px] min-h-screen bg-surface-page px-5 pt-4 pb-10 flex flex-col justify-between">
+
+    <div>
+      
+      <header class="pt-2 pb-5">
+        <div class="grid grid-cols-[48px_1fr_48px] items-center"><a href="#" aria-label="Voltar" class="w-12 h-12 -ml-2 rounded-full flex items-center justify-center text-text-primary hover:bg-slate-200/60 active:bg-slate-200 transition-colors">
+          <i class="ph ph-arrow-left text-[24px]"></i>
+        </a><img alt="Apostolic HUB" src="../_assets/logo_blue.png" class="h-9 w-auto mx-auto object-contain"/><span></span></div>
+
+        <div class="mt-2">
+          <h1 class="text-[22px] font-bold text-text-primary leading-tight">
+            Criar conta
+          </h1>
+          <p class="text-[16px] text-text-muted mt-1 leading-relaxed">
+            Leva um minuto. Ao criar, você já entra no app.
+          </p>
+        </div>
+      </header>
+
+      
+      <form class="space-y-5" onsubmit="event.preventDefault();">
+
+        
+        <div class="flex flex-col space-y-2">
+          <label for="nome" class="text-[14px] font-semibold text-text-primary">Nome completo<span class="text-[#b3123a] ml-0.5" aria-hidden="true">*</span></label>
+          <div class="w-full h-14 bg-surface-card rounded-[16px] border border-border-field px-4 flex items-center shadow-none focus-within:border-brand focus-within:ring-1 focus-within:ring-brand">
+            <input
+              type="text"
+              id="nome"
+              value="Rute Almeida Campos"
+              class="w-full h-full bg-transparent text-[16px] text-text-primary font-normal focus:outline-none"
+            >
+          </div>
+        </div>
+
+        
+        <div class="flex flex-col space-y-2">
+          <label for="congregacao" class="text-[14px] font-semibold text-text-primary">Congregação<span class="text-[#b3123a] ml-0.5" aria-hidden="true">*</span></label>
+          <div role="button" tabindex="0" class="w-full h-14 bg-surface-card rounded-[16px] border border-border-field px-4 flex items-center justify-between cursor-pointer hover:border-text-muted transition-colors">
+            <div class="flex items-center space-x-3 overflow-hidden">
+              <i class="ph ph-church text-[24px] text-text-muted flex-shrink-0"></i>
+              <span class="text-[16px] text-text-primary truncate">Pedra Alta - MG</span>
+            </div>
+            <i class="ph ph-caret-down text-[20px] text-text-muted flex-shrink-0 ml-2"></i>
+          </div>
+          
+          <div class="flex items-start space-x-1.5 pt-0.5">
+            <i class="ph ph-info text-[16px] text-text-muted flex-shrink-0 mt-0.5"></i>
+            <p class="text-[14px] text-text-muted leading-snug">
+              Escolha com atenção. Para mudar depois, você precisa pedir a troca.
+            </p>
+          </div>
+        </div>
+
+        
+        <div class="flex flex-col space-y-2">
+          <label for="email" class="text-[14px] font-semibold text-text-primary">E-mail<span class="text-[#b3123a] ml-0.5" aria-hidden="true">*</span></label>
+          <div class="w-full h-14 bg-surface-card rounded-[16px] border border-border-field px-4 flex items-center shadow-none focus-within:border-brand focus-within:ring-1 focus-within:ring-brand">
+            <input
+              type="email"
+              id="email"
+              value="rute.campos@exemplo.com"
+              class="w-full h-full bg-transparent text-[16px] text-text-primary font-normal focus:outline-none"
+            >
+          </div>
+        </div>
+
+        
+        <div data-p1><p class="text-[14px] font-semibold mb-2">Aniversário<span class="font-normal text-[#5c616b]"> (opcional)</span></p><div class="grid grid-cols-[1fr_1.5fr_1.3fr] gap-2"><div class="h-14 px-4 rounded-[16px] border border-[#d7dae0] bg-white flex items-center justify-between text-[16px] "><span class="truncate">14</span><i class="ph ph-caret-down text-[18px] text-[#5c616b] shrink-0"></i></div><div class="h-14 px-4 rounded-[16px] border border-[#d7dae0] bg-white flex items-center justify-between text-[16px] "><span class="truncate">Março</span><i class="ph ph-caret-down text-[18px] text-[#5c616b] shrink-0"></i></div><div class="h-14 px-4 rounded-[16px] border border-[#d7dae0] bg-white flex items-center text-[16px] text-[#5c616b]">Ano</div></div><p class="mt-2 text-[14px] text-[#5c616b] leading-snug">Dia e mês bastam; o ano é opcional. Usamos só para lembrar do seu aniversário.</p></div>
+
+        
+        <div class="flex flex-col space-y-2">
+          <label for="senha" class="text-[14px] font-semibold text-text-primary">Senha<span class="text-[#b3123a] ml-0.5" aria-hidden="true">*</span></label>
+          <div class="w-full h-14 bg-surface-card rounded-[16px] border border-border-field px-4 flex items-center justify-between shadow-none focus-within:border-brand focus-within:ring-1 focus-within:ring-brand">
+            <input
+              type="password"
+              id="senha"
+              value="••••••••••••"
+              class="w-full h-full bg-transparent text-[16px] text-text-primary font-normal focus:outline-none pr-2"
+            >
+            <button type="button" aria-label="Mostrar ou ocultar senha" class="w-10 h-10 -mr-2 flex items-center justify-center text-text-muted hover:text-text-primary transition-colors flex-shrink-0">
+              <i class="ph ph-eye text-[24px]"></i>
+            </button>
+          </div>
+          <p class="text-[14px] text-text-muted leading-snug">
+            Pelo menos 8 caracteres, com letras e números
+          </p>
+        </div>
+
+        
+        <div class="flex flex-col space-y-2">
+          <label for="confirmar-senha" class="text-[14px] font-semibold text-text-primary">Confirmar senha<span class="text-[#b3123a] ml-0.5" aria-hidden="true">*</span></label>
+          <div class="w-full h-14 bg-surface-card rounded-[16px] border border-border-field px-4 flex items-center justify-between shadow-none focus-within:border-brand focus-within:ring-1 focus-within:ring-brand">
+            <input
+              type="password"
+              id="confirmar-senha"
+              value="••••••••••••"
+              class="w-full h-full bg-transparent text-[16px] text-text-primary font-normal focus:outline-none pr-2"
+            >
+            <button type="button" aria-label="Mostrar ou ocultar senha" class="w-10 h-10 -mr-2 flex items-center justify-center text-text-muted hover:text-text-primary transition-colors flex-shrink-0">
+              <i class="ph ph-eye text-[24px]"></i>
+            </button>
+          </div>
+        </div>
+
+        
+        <div data-p1 class="pt-2"><label class="min-h-[48px] flex items-start gap-3 py-1.5 cursor-pointer"><input type="checkbox" checked class="mt-0.5 w-5 h-5 rounded-[4px] border-border-field accent-brand cursor-pointer flex-shrink-0"><span class="text-[15px] text-text-primary leading-snug">Tenho 18 anos ou mais, ou meu responsável autorizou<span class="text-[#b3123a] ml-0.5" aria-hidden="true">*</span></span></label><label class="min-h-[48px] flex items-start gap-3 py-1.5 cursor-pointer"><input type="checkbox" checked class="mt-0.5 w-5 h-5 rounded-[4px] border-border-field accent-brand cursor-pointer flex-shrink-0"><span class="text-[15px] text-text-primary leading-snug">Li e aceito o <a href="#" class="text-brand font-semibold hover:underline">termo de uso e privacidade</a><span class="text-[#b3123a] ml-0.5" aria-hidden="true">*</span></span></label><p class="pl-8 text-[13px] text-text-muted">O termo abre no navegador.</p></div>
+
+        
+        <div class="pt-4 space-y-4">
+          <button
+            type="submit"
+            class="w-full h-[52px] bg-brand hover:bg-brand-dark active:bg-brand-dark text-white text-[16px] font-semibold rounded-full flex items-center justify-center transition-colors shadow-none"
+          >
+            Criar conta
+          </button>
+
+          <div class="text-center pt-1">
+            <a
+              href="#"
+              class="inline-flex items-center justify-center min-h-[48px] px-4 text-brand font-semibold text-[16px] hover:underline transition-colors"
+            >
+              Já tenho conta
+            </a>
+          </div>
+        </div>
+
+      </form>
+    </div>
+
+  </main>
+
+</body>
+</html>

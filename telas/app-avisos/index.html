@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=390, initial-scale=1.0">
+  <title>Apostolic HUB - Avisos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {"background":"#f6f7f9","surface-bright":"#ffffff","surface-dim":"#e6e8ec","surface-container-lowest":"#ffffff","surface-container-low":"#f6f7f9","surface-container":"#eef0f4","surface-container-high":"#e6e8ec","surface-container-highest":"#d7dae0","surface-variant":"#eef0f4","on-surface":"#1a1c21","on-background":"#1a1c21","on-surface-variant":"#5c616b","outline":"#d7dae0","outline-variant":"#e6e8ec","inverse-surface":"#1a1c21","secondary":"#5c616b","on-error-container":"#b3123a","error":"#b3123a","error-container":"#fce6ec","primary":"#052fae","primary-container":"#052fae","on-primary":"#ffffff","on-primary-container":"#ffffff","secondary-container":"#eef0f4","on-secondary-container":"#1a1c21","on-secondary":"#ffffff","tertiary":"#ffd700","on-error":"#ffffff","surface-tint":"#052fae","inverse-on-surface":"#f6f7f9",
+            brand: '#052fae',
+            'brand-container': '#eef2fd',
+            'brand-text': '#03217d',
+            page: '#f6f7f9',
+            surface: '#ffffff',
+            border: '#e6e8ec',
+            'border-variant': '#d7dae0',
+            text: '#1a1c21',
+            muted: '#5c616b',
+            'urgente-text': '#b3123a',
+            'urgente-bg': '#fce6ec',
+            'alteracao-text': '#9a4a00',
+            'alteracao-bg': '#fff0de',
+            'cancelamento-text': '#4a4f59',
+            'cancelamento-bg': '#eceef2',
+            'aviso-text': '#052fae',
+            'aviso-bg': '#eef2fd',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f6f7f9;
+      color: #1a1c21;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tap-target {
+      min-height: 48px;
+    }
+    .unread-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 9999px;
+      background-color: #052fae;
+    }
+  </style>
+<style id="sem-barra-rolagem">html{scrollbar-width:none}html::-webkit-scrollbar{display:none}</style></head>
+<body class="min-h-screen flex">
+  
+  <main class="w-[390px] min-h-screen bg-[#f6f7f9] relative pb-[84px] shadow-sm flex flex-col">
+
+    
+    <header class="pt-6 px-5 pb-3">
+      <div class="flex items-center justify-between min-h-[40px] mb-3">
+        <h1 class="text-[22px] font-bold tracking-tight text-[#1a1c21]">Avisos</h1>
+        <button type="button" class="text-[14px] font-semibold text-[#052fae] hover:opacity-80 transition-opacity active:scale-[0.98] tap-target flex items-center">
+          Marcar todos como lidos
+        </button>
+      </div>
+
+      
+      <button type="button" class="w-full h-12 bg-white rounded-full border border-[#e6e8ec] px-4 flex items-center justify-between text-[#1a1c21] tap-target active:bg-neutral-50 transition-colors">
+        <div class="flex items-center gap-2.5">
+          <i class="ph ph-church text-[20px] text-[#5c616b]"></i>
+          <span class="text-[15px] font-semibold text-[#1a1c21]">Pedra Alta - MG</span>
+        </div>
+        <i class="ph ph-caret-down text-[18px] text-[#5c616b]"></i>
+      </button>
+
+      
+      <div class="mt-4 p-1 bg-[#eef0f4] rounded-full flex gap-1 h-[44px]">
+        <button type="button" class="flex-1 rounded-full bg-[#052fae] text-white text-[14px] font-semibold flex items-center justify-center transition-all shadow-none">
+          Todos
+        </button>
+        <button type="button" class="flex-1 rounded-full text-[#5c616b] text-[14px] font-medium flex items-center justify-center hover:text-[#1a1c21] transition-colors">
+          Não lidos (3)
+        </button>
+      </div>
+    </header>
+
+    
+    <section class="px-5 mt-2 flex-1">
+      <div class="bg-white rounded-[24px] border border-[#e6e8ec] overflow-hidden">
+
+        
+        <article class="p-4 relative hover:bg-neutral-50 transition-colors cursor-pointer">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="unread-dot shrink-0" aria-label="Não lido"></span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[13px] font-semibold bg-[#fce6ec] text-[#b3123a]">
+                Urgente
+              </span>
+            </div>
+            <span class="text-[13px] text-[#5c616b] font-medium tracking-tight">Hoje, 08:10</span>
+          </div>
+          <div class="pl-[15px]">
+            <h2 class="text-[16px] font-bold text-[#1a1c21] leading-snug mb-1">
+              Reunião de domingo começa às 9h
+            </h2>
+            <p class="text-[14px] text-[#5c616b] leading-relaxed line-clamp-2">
+              Por causa da manutenção do salão, a Reunião de domingo começa mais cedo.
+            </p>
+          </div>
+        </article>
+
+        <div class="h-[1px] bg-[#e6e8ec] mx-4"></div>
+
+        
+        <article class="p-4 relative hover:bg-neutral-50 transition-colors cursor-pointer">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="unread-dot shrink-0" aria-label="Não lido"></span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[13px] font-semibold bg-[#fff0de] text-[#9a4a00]">
+                Alteração
+              </span>
+            </div>
+            <span class="text-[13px] text-[#5c616b] font-medium tracking-tight">24/11</span>
+          </div>
+          <div class="pl-[15px]">
+            <h2 class="text-[16px] font-bold text-[#1a1c21] leading-snug mb-1">
+              Reunião de sábado passa para o salão dos fundos
+            </h2>
+            <p class="text-[14px] text-[#5c616b] leading-relaxed line-clamp-2">
+              Enquanto o salão principal é pintado, as Reuniões acontecem no salão dos fundos.
+            </p>
+          </div>
+        </article>
+
+        <div class="h-[1px] bg-[#e6e8ec] mx-4"></div>
+
+        
+        <article class="p-4 relative hover:bg-neutral-50 transition-colors cursor-pointer">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="unread-dot shrink-0" aria-label="Não lido"></span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[13px] font-semibold bg-[#eceef2] text-[#4a4f59]">
+                Cancelamento
+              </span>
+            </div>
+            <span class="text-[13px] text-[#5c616b] font-medium tracking-tight">27/11</span>
+          </div>
+          <div class="pl-[15px]">
+            <h2 class="text-[16px] font-bold text-[#1a1c21] leading-snug mb-1">
+              Sem Reunião no sábado, 05/12
+            </h2>
+            <p class="text-[14px] text-[#5c616b] leading-relaxed line-clamp-2">
+              A congregação estará fechada para a limpeza da caixa d'água.
+            </p>
+          </div>
+        </article>
+
+        <div class="h-[1px] bg-[#e6e8ec] mx-4"></div>
+
+        
+        <article class="p-4 relative hover:bg-neutral-50 transition-colors cursor-pointer">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="w-[7px] shrink-0"></span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[13px] font-semibold bg-[#eef2fd] text-[#052fae]">
+                Aviso
+              </span>
+            </div>
+            <span class="text-[13px] text-[#5c616b] font-medium tracking-tight">28/11</span>
+          </div>
+          <div class="pl-[15px]">
+            <h2 class="text-[16px] font-normal text-[#1a1c21] leading-snug mb-1">
+              Campanha do agasalho
+            </h2>
+            <p class="text-[14px] text-[#5c616b] leading-relaxed line-clamp-2">
+              Traga roupas e cobertores em bom estado até o fim do mês.
+            </p>
+          </div>
+        </article>
+
+        <div class="h-[1px] bg-[#e6e8ec] mx-4"></div>
+
+        
+        <article class="p-4 relative hover:bg-neutral-50 transition-colors cursor-pointer">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="w-[7px] shrink-0"></span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[13px] font-semibold bg-[#eef2fd] text-[#052fae]">
+                Aviso
+              </span>
+            </div>
+            <span class="text-[13px] text-[#5c616b] font-medium tracking-tight">20/11</span>
+          </div>
+          <div class="pl-[15px]">
+            <h2 class="text-[16px] font-normal text-[#1a1c21] leading-snug mb-1">
+              Novo horário da secretaria
+            </h2>
+            <p class="text-[14px] text-[#5c616b] leading-relaxed line-clamp-2">
+              A secretaria agora abre às terças e quintas, das 18h às 20h.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    
+    
+
+  </main>
+<nav data-barra-app class="fixed bottom-0 left-0 w-full max-w-[390px] h-[72px] bg-white border-t border-[#e6e8ec] shadow-[0_-4px_12px_rgba(0,0,0,0.05)] px-2 flex items-center justify-around z-30"><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-house text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Início</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-calendar-blank text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Agenda</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-book-open text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Hinos</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1"><div class="w-12 h-7 bg-[#eef2fd] rounded-full flex items-center justify-center text-[#052fae]"><i class="ph ph-megaphone text-[20px]"></i></div><span class="text-[11px] font-bold text-[#052fae] mt-0.5">Avisos</span></button><button type="button" class="flex flex-col items-center justify-center flex-1 h-full py-1 text-[#5c616b]"><div class="w-12 h-7 flex items-center justify-center"><i class="ph ph-user text-[20px]"></i></div><span class="text-[11px] font-medium mt-0.5">Perfil</span></button></nav><div style="height:88px"></div>
+
+</body>
+</html>

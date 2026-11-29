@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apostolic HUB · Documentação das telas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/doc.css">
+<link rel="icon" href="assets/logo.png">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="index.html"><img src="assets/logo.png" alt="" width="28" height="28"><span>Apostolic HUB</span></a>
+    <span class="topo-sub">Documentação das telas</span>
+  </div>
+</header>
+<main class="inicio">
+  <section class="hero">
+    <h1>Apostolic HUB</h1>
+    <p class="lead">O aplicativo e o painel da Igreja Apostólica: todas as telas, uma a uma.</p>
+    <p>O Apostolic HUB junta num lugar só a vida de cada congregação: eventos, avisos, programação de hinos e o coral, com os ensaios e a chamada. Cada congregação cuida das próprias informações, e a administração geral acompanha todas.</p>
+    <p>O sistema tem duas faces. O aplicativo de celular é para os membros, os coralistas e os regentes: ver a agenda e os avisos, responder se vai a um evento, acompanhar os hinos e, no coral, marcar presença e fazer a chamada do ensaio. O painel web é para a administração: cadastrar e publicar, aprovar pedidos e acompanhar os números da congregação.</p>
+    <p>Esta documentação mostra todas as telas do protótipo, na ordem em que a pessoa usa. Os nomes, e-mails, telefones e números que aparecem nas telas são inventados.</p>
+    <div class="numeros">
+      <a href="#app"><b>77</b><span>telas do aplicativo</span></a>
+      <a href="#web"><b>53</b><span>telas do painel web</span></a>
+      <span><b>130</b><span>telas no total</span></span>
+    </div>
+  </section>
+  <section class="papeis">
+    <h2>Quem é quem</h2>
+    <p>Cada tela diz quem a vê. São cinco papéis:</p>
+    <dl><div><dt><span class="papel p-membro">membro</span></dt><dd>Qualquer pessoa com conta no aplicativo. Escolhe a congregação ao se cadastrar, sem precisar de aprovação. É o papel de todo mundo: coralistas, regentes e admins também usam as telas marcadas como membro.</dd></div><div><dt><span class="papel p-coralista">coralista</span></dt><dd>Membro que faz parte do coral da congregação, depois de ter o pedido aprovado. Marca presença nos ensaios e acompanha a própria frequência.</dd></div><div><dt><span class="papel p-regente">regente</span></dt><dd>Quem dirige o coral. Pode haver mais de um por congregação. Aprova os pedidos do coral, marca os ensaios, faz a chamada e cuida da programação de hinos.</dd></div><div><dt><span class="papel p-admin">admin da congregação</span></dt><dd>Quem administra uma congregação pelo painel web: membros, regentes, eventos, avisos, dados da congregação e pedidos.</dd></div><div><dt><span class="papel p-super">super admin</span></dt><dd>A administração geral da igreja. Vê todas as congregações no painel, cria congregações e cuida do que vale para todas.</dd></div></dl>
+  </section>
+  <section class="como">
+    <h2>Como ler</h2>
+    <ul><li>Cada tela tem o print, quem a vê e um resumo do que ela faz. Clique no print para ampliar.</li><li>&quot;Abrir a tela interativa&quot; abre o protótipo da tela numa aba nova. Ele é só um desenho navegável: os botões não salvam nada.</li><li>Quando a tela muda conforme a situação (por exemplo, sem internet ou depois de confirmar), os outros estados aparecem logo abaixo, cada um com uma legenda.</li><li>&quot;Folha&quot; é a janela que sobe por cima da tela, de baixo para cima, para uma escolha ou confirmação rápida.</li><li>No painel, o print maior é a tela no computador, e o menor, a mesma tela no celular.</li></ul>
+  </section>
+  <section class="parte" id="app">
+  <h2>Parte 1 · Aplicativo (celular) <span>77 telas</span></h2>
+  <p class="parte-intro">O aplicativo é para os membros, os coralistas e os regentes. As telas estão na ordem de uso: primeiro entrar, depois o dia a dia, o coral e, por fim, a conta.</p>
+  <div class="grupos">
+  <div class="gcard">
+    <h3><a href="app-entrar.html">Abrir e entrar</a> <span>7</span></h3>
+    <p>A abertura do aplicativo, o login, a criação de conta e a recuperação de senha.</p>
+    <ul><li><a href="app-entrar.html#app-splash">Abertura do app</a></li><li><a href="app-entrar.html#app-atualizar">Atualize o app</a></li><li><a href="app-entrar.html#app-login">Entrar</a></li><li><a href="app-entrar.html#app-cadastro">Criar conta</a></li><li><a href="app-entrar.html#app-recuperar-senha">Recuperar senha</a></li><li><a href="app-entrar.html#app-recuperar-enviado">Link de senha enviado</a></li><li><a href="app-entrar.html#app-termo-mudou">O termo de uso mudou</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-inicio.html">Início</a> <span>2</span></h3>
+    <p>A primeira tela depois de entrar. É a mesma para todos, e cada pessoa vê os blocos que pode usar.</p>
+    <ul><li><a href="app-inicio.html#app-inicio-membro">Início do membro</a></li><li><a href="app-inicio.html#app-inicio-regente">Início do regente</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-agenda.html">Agenda e eventos</a> <span>4</span></h3>
+    <p>Os eventos e ensaios da congregação, e a resposta &quot;Você vai?&quot;.</p>
+    <ul><li><a href="app-agenda.html#app-agenda">Agenda</a></li><li><a href="app-agenda.html#app-evento">Detalhe do evento</a></li><li><a href="app-agenda.html#app-evento-cancelado">Evento cancelado</a></li><li><a href="app-agenda.html#app-evento-passado">Evento que já aconteceu</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-avisos.html">Avisos e notificações</a> <span>5</span></h3>
+    <p>Os avisos da congregação e tudo o que o aplicativo avisa.</p>
+    <ul><li><a href="app-avisos.html#app-avisos">Avisos</a></li><li><a href="app-avisos.html#app-aviso">Detalhe do aviso</a></li><li><a href="app-avisos.html#app-notificacoes">Central de notificações</a></li><li><a href="app-avisos.html#app-notificacao">Notificação aberta</a></li><li><a href="app-avisos.html#app-notificacoes-preferencias">Preferências de notificação</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-hinos.html">Hinos</a> <span>10</span></h3>
+    <p>A programação de hinos de cada reunião, as sugestões dos membros e o trabalho do regente.</p>
+    <ul><li><a href="app-hinos.html#app-hinos">Hinos da reunião</a></li><li><a href="app-hinos.html#app-hino-sugerir">Sugerir hino</a></li><li><a href="app-hinos.html#app-minhas-sugestoes">Minhas sugestões</a></li><li><a href="app-hinos.html#app-hinos-regente">Hinos (visão do regente)</a></li><li><a href="app-hinos.html#app-hinos-editar-escolha">O que mudar na programação</a></li><li><a href="app-hinos.html#app-hinos-editar">Editar programação</a></li><li><a href="app-hinos.html#app-hino-adicionar">Adicionar hino à programação</a></li><li><a href="app-hinos.html#app-hino-novo-repertorio">Novo hino no repertório</a></li><li><a href="app-hinos.html#app-hinos-sugestoes">Sugestões de hino (regente)</a></li><li><a href="app-hinos.html#app-sugestao-aprovar">Aprovar sugestão de hino</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-coral.html">Coral</a> <span>27</span></h3>
+    <p>O coração do aplicativo: entrar no coral, os ensaios, a chamada, as justificativas, a frequência e os ensaios com outras congregações.</p>
+    <ul><li><a href="app-coral.html#app-coral-pedido">Meu pedido para entrar no coral</a></li><li><a href="app-coral.html#app-coral-meus-pedidos">Meus pedidos do coral</a></li><li><a href="app-coral.html#app-coral-pedidos">Pedidos do coral (regente)</a></li><li><a href="app-coral.html#app-coral">Coral do coralista</a></li><li><a href="app-coral.html#app-ensaio-detalhe">Detalhe do ensaio</a></li><li><a href="app-coral.html#app-coral-fora-raio">Estou aqui: longe do local</a></li><li><a href="app-coral.html#app-coral-presente">Presença registrada</a></li><li><a href="app-coral.html#app-coral-nao-vou">Não vou ao ensaio</a></li><li><a href="app-coral.html#app-coral-sem-ensaio">Dia sem ensaio</a></li><li><a href="app-coral.html#app-comprovante-presenca">Comprovante de presença</a></li><li><a href="app-coral.html#app-comprovante-justificativa">Comprovante de justificativa</a></li><li><a href="app-coral.html#app-ensaio-marcar">Marcar ensaio</a></li><li><a href="app-coral.html#app-chamada-abrir">Abrir a chamada</a></li><li><a href="app-coral.html#app-chamada">Chamada aberta (regente)</a></li><li><a href="app-coral.html#app-chamada-encerrada">Chamada encerrada</a></li><li><a href="app-coral.html#app-chamada-sem">Ensaio sem chamada</a></li><li><a href="app-coral.html#app-corrigir-presenca">Corrigir presença</a></li><li><a href="app-coral.html#app-justificativas-pendentes">Justificativas pendentes</a></li><li><a href="app-coral.html#app-frequencia">Minha frequência</a></li><li><a href="app-coral.html#app-convites-recebidos">Convites de ensaio conjunto</a></li><li><a href="app-coral.html#app-conjunto-aceitar">Detalhe do convite de ensaio conjunto</a></li><li><a href="app-coral.html#app-coral-visitante">Coral no ensaio conjunto (convidado)</a></li><li><a href="app-coral.html#app-temporaria-pedir">Pedir para cantar em outro coral</a></li><li><a href="app-coral.html#app-temporaria-aguardando">Acompanhar pedido de outro coral</a></li><li><a href="app-coral.html#app-coral-temporario">Coral durante a participação temporária</a></li><li><a href="app-coral.html#app-pedidos-temporaria">Pedidos para cantar em outro coral</a></li><li><a href="app-coral.html#app-decidir-temporaria">Decidir pedido de participação temporária</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-congregacoes.html">Congregações e troca</a> <span>8</span></h3>
+    <p>As congregações da igreja, a própria congregação e o pedido para mudar de congregação.</p>
+    <ul><li><a href="app-congregacoes.html#app-congregacoes">Lista de congregações</a></li><li><a href="app-congregacoes.html#app-congregacao">Minha congregação</a></li><li><a href="app-congregacoes.html#app-congregacao-outra">Outra congregação</a></li><li><a href="app-congregacoes.html#app-fotos">Fotos da congregação</a></li><li><a href="app-congregacoes.html#app-troca-congregacao">Pedir troca de congregação</a></li><li><a href="app-congregacoes.html#app-troca-aguardando">Pedido de troca aguardando</a></li><li><a href="app-congregacoes.html#app-troca-aprovado">Troca de congregação aprovada</a></li><li><a href="app-congregacoes.html#app-troca-negado">Troca de congregação negada</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-perfil.html">Perfil e conta</a> <span>10</span></h3>
+    <p>Os dados da pessoa, a segurança da conta, a privacidade e o contato para relatar problemas.</p>
+    <ul><li><a href="app-perfil.html#app-perfil">Perfil</a></li><li><a href="app-perfil.html#app-editar-perfil">Editar perfil</a></li><li><a href="app-perfil.html#app-trocar-email">Trocar e-mail</a></li><li><a href="app-perfil.html#app-mudar-senha">Mudar senha</a></li><li><a href="app-perfil.html#app-aparelhos">Aparelhos conectados</a></li><li><a href="app-perfil.html#app-privacidade">Privacidade</a></li><li><a href="app-perfil.html#app-meus-dados">Meus dados</a></li><li><a href="app-perfil.html#app-excluir-conta">Excluir minha conta</a></li><li><a href="app-perfil.html#app-relatar">Relatar problema no app</a></li><li><a href="app-perfil.html#app-relatar-enviado">Relato enviado</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="app-estados.html">Estados gerais</a> <span>4</span></h3>
+    <p>Como qualquer tela se comporta enquanto carrega, sem internet, com erro ou sem nada para mostrar.</p>
+    <ul><li><a href="app-estados.html#app-estado-carregando">Carregando</a></li><li><a href="app-estados.html#app-estado-sem-conexao">Sem conexão</a></li><li><a href="app-estados.html#app-estado-erro">Erro ao carregar</a></li><li><a href="app-estados.html#app-estado-vazio">Lista vazia</a></li></ul>
+  </div>
+  </div>
+</section>
+<section class="parte" id="web">
+  <h2>Parte 2 · Painel web (administração) <span>53 telas</span></h2>
+  <p class="parte-intro">O painel é aberto no navegador, no computador ou no celular. É para a administração: o admin da congregação cuida da própria congregação, e o super admin, da igreja toda. O regente faz o trabalho dele pelo aplicativo.</p>
+  <div class="grupos">
+  <div class="gcard">
+    <h3><a href="web-entrada.html">Entrada e segurança</a> <span>6</span></h3>
+    <p>Entrar no painel, recuperar a senha, a verificação em duas etapas e o próprio perfil.</p>
+    <ul><li><a href="web-entrada.html#web-login">Entrar no painel</a></li><li><a href="web-entrada.html#web-recuperar-senha">Recuperar senha</a></li><li><a href="web-entrada.html#web-termo-mudou">O termo de uso mudou</a></li><li><a href="web-entrada.html#web-ativar-2fa">Ativar a verificação em duas etapas</a></li><li><a href="web-entrada.html#web-meu-perfil">Meu perfil</a></li><li><a href="web-entrada.html#web-trocar-email">Trocar e-mail</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-inicio.html">Início do painel</a> <span>3</span></h3>
+    <p>A estrutura do painel e a primeira tela, com o que está esperando por uma decisão.</p>
+    <ul><li><a href="web-inicio.html#web-shell">Estrutura do painel (menu e barra do topo)</a></li><li><a href="web-inicio.html#web-inicio">Início</a></li><li><a href="web-inicio.html#web-inicio-nova">Início de uma congregação nova</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-membros.html">Membros e equipe</a> <span>11</span></h3>
+    <p>A lista de membros, a ficha de cada um, a equipe, os aniversariantes e os pedidos de troca de congregação.</p>
+    <ul><li><a href="web-membros.html#web-membros">Membros</a></li><li><a href="web-membros.html#web-membro-ficha">Ficha do membro</a></li><li><a href="web-membros.html#web-membro-desativar">Desativar conta</a></li><li><a href="web-membros.html#web-membro-mudar-congregacao">Mudar de congregação</a></li><li><a href="web-membros.html#web-equipe">Equipe</a></li><li><a href="web-membros.html#web-equipe-nomear-regente">Nomear regente</a></li><li><a href="web-membros.html#web-aniversariantes">Aniversariantes</a></li><li><a href="web-membros.html#web-aniversariantes-felicitar">Felicitar aniversariante</a></li><li><a href="web-membros.html#web-pedidos-troca">Pedidos de troca de congregação</a></li><li><a href="web-membros.html#web-pedidos-troca-aprovar">Aprovar troca de congregação</a></li><li><a href="web-membros.html#web-pedidos-troca-negar">Negar troca de congregação</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-coral.html">Coral</a> <span>7</span></h3>
+    <p>Os pedidos do coral, os coralistas, os ensaios, a chamada e a frequência.</p>
+    <ul><li><a href="web-coral.html#web-coral">Coral: pedidos para entrar</a></li><li><a href="web-coral.html#web-coral-coralistas">Coral: coralistas</a></li><li><a href="web-coral.html#web-coral-temporaria">Coral: participação temporária</a></li><li><a href="web-coral.html#web-ensaios">Ensaios</a></li><li><a href="web-coral.html#web-ensaio-chamada">Chamada do ensaio</a></li><li><a href="web-coral.html#web-ensaio-corrigir">Corrigir presença</a></li><li><a href="web-coral.html#web-frequencia">Frequência do coral</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-eventos.html">Eventos e agenda</a> <span>5</span></h3>
+    <p>Criar, editar e acompanhar os eventos da congregação.</p>
+    <ul><li><a href="web-eventos.html#web-eventos">Eventos</a></li><li><a href="web-eventos.html#web-eventos-calendario">Eventos no calendário</a></li><li><a href="web-eventos.html#web-evento-novo">Novo evento</a></li><li><a href="web-eventos.html#web-evento-editar">Editar evento</a></li><li><a href="web-eventos.html#web-evento-presenca">Presença no evento</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-avisos.html">Avisos</a> <span>5</span></h3>
+    <p>Publicar avisos e acompanhar quem leu.</p>
+    <ul><li><a href="web-avisos.html#web-avisos">Avisos</a></li><li><a href="web-avisos.html#web-avisos-convites">Avisos com convites esperando</a></li><li><a href="web-avisos.html#web-aviso-novo">Novo aviso</a></li><li><a href="web-avisos.html#web-aviso-leitura">Leitura do aviso</a></li><li><a href="web-avisos.html#web-convites">Convites recebidos</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-hinos.html">Hinos</a> <span>4</span></h3>
+    <p>A programação de hinos, o repertório e as sugestões dos membros.</p>
+    <ul><li><a href="web-hinos.html#web-hinos-padrao">Hinos: programação padrão</a></li><li><a href="web-hinos.html#web-hinos-especial">Hinos: programação especial</a></li><li><a href="web-hinos.html#web-hinos-repertorio">Hinos: repertório</a></li><li><a href="web-hinos.html#web-hinos-sugestoes">Hinos: sugestões</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-congregacao.html">Congregação</a> <span>1</span></h3>
+    <p>Os dados da congregação: endereço, local do ensaio, regras e prazos.</p>
+    <ul><li><a href="web-congregacao.html#web-dados">Dados da congregação</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-global.html">Igreja toda (só super admin)</a> <span>6</span></h3>
+    <p>O que vale para a igreja toda: a visão geral, as congregações e os textos das notificações.</p>
+    <ul><li><a href="web-global.html#web-visao-geral">Visão geral</a></li><li><a href="web-global.html#web-congregacoes">Congregações</a></li><li><a href="web-global.html#web-congregacao-nova">Nova congregação</a></li><li><a href="web-global.html#web-congregacao-encerrar">Encerrar congregação</a></li><li><a href="web-global.html#web-notificacoes">Notificações</a></li><li><a href="web-global.html#web-notificacao-editar">Editar texto de notificação</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-suporte.html">Suporte</a> <span>4</span></h3>
+    <p>Relatar um problema e acompanhar os problemas relatados.</p>
+    <ul><li><a href="web-suporte.html#web-relatar-problema">Relatar problema no sistema</a></li><li><a href="web-suporte.html#web-meus-relatos">Meus relatos</a></li><li><a href="web-suporte.html#web-problemas">Problemas relatados</a></li><li><a href="web-suporte.html#web-problema-detalhe">Relato aberto</a></li></ul>
+  </div>
+  <div class="gcard">
+    <h3><a href="web-estados.html">Estados</a> <span>1</span></h3>
+    <p>Como as telas do painel se comportam enquanto carregam, com erro ou sem nada para mostrar.</p>
+    <ul><li><a href="web-estados.html#web-estados">Estados das telas</a></li></ul>
+  </div>
+  </div>
+</section>
+</main>
+<footer class="rodape"><p>Protótipo de telas · dados fictícios · atualizado em 29/11/2026</p></footer>
+<div class="zoom" id="zoom" hidden><button type="button" aria-label="Fechar">×</button><img alt=""></div>
+<script src="assets/doc.js"></script>
+</body>
+</html>
